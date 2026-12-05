@@ -1,12 +1,12 @@
 {
   "bar": {
-    "background": "none",
+    "background": "opaque",
     "layout": {
       "center": [
         {
+          "id": "omarchy.clock",
           "format": "ddd d MMM HH:mm",
           "formatAlt": "d MMMM 'W'ww yyyy",
-          "id": "omarchy.clock",
           "verticalFormat": "HH\n—\nmm"
         }
       ],
@@ -51,14 +51,14 @@
       "left": [
         {
           "id": "omarchy.menu"
-        },
-        {
-          "id": "omarchy.workspaces"
         }
       ],
       "right": [
         {
           "id": "omarchy.tray"
+        },
+        {
+          "id": "makunin.omadeploy"
         },
         {
           "id": "omarchy.keyboard-layout"
@@ -73,26 +73,48 @@
           "id": "omarchy.network"
         },
         {
-          "id": "omarchy.audio"
-        },
-        {
           "id": "omarchy.monitor"
         },
         {
-          "id": "omarchy.power"
+          "id": "omarchy.audio"
+        },
+        {
+          "id": "omarchy.power",
+          "showPercentage": false
         }
       ],
       "tray": [
         {
           "id": "superwhisper.panel"
+        },
+        {
+          "id": "io.github.simonschubert.omalauncher"
+        },
+        {
+          "id": "com.omastorm.radar"
+        },
+        {
+          "id": "io.github.twiking.omacontrol"
         }
       ]
     },
-    "position": "top"
+    "position": "top",
+    "id": "yakumy.station",
+    "monitors": {
+      "eDP-1": {
+        "enabled": true,
+        "position": "top",
+        "width": 100,
+        "height": 0,
+        "background": "solid",
+        "style": "pill",
+        "contentSize": 0
+      }
+    }
   },
   "dock": {
     "pinned": [
-      "org.gnome.Nautilus",
+      "folio",
       "chromium",
       "foot",
       "omacalc",
@@ -100,12 +122,33 @@
       "X",
       "YouTube"
     ],
-    "position": "bottom"
+    "position": "bottom",
+    "visibility": "hidden"
   },
   "idle": {
     "lock": 300,
     "screensaver": 150
   },
-  "plugins": [],
-  "version": 1
+  "plugins": [
+    {
+      "id": "typecraft.omacast"
+    },
+    {
+      "id": "io.github.sirjul1337.lock-explorer",
+      "tourSeen": true,
+      "openAs": "panel",
+      "design": "island"
+    },
+    {
+      "id": "io.github.codesmith28.omalt-tab"
+    }
+  ],
+  "version": 1,
+  "disabledPlugins": [
+    "omarchy.lock",
+    "omarchy.disk-speedtest"
+  ],
+  "cloneSourceRestores": [
+    "io.github.sirjul1337.lock-explorer"
+  ]
 }

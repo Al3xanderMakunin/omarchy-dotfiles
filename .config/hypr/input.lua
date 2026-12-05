@@ -57,10 +57,11 @@
 -- hl.gesture({ fingers = 3, direction = "left", action = function() hl.dispatch(hl.dsp.focus({ direction = "l" })) end })
 -- hl.gesture({ fingers = 3, direction = "right", action = function() hl.dispatch(hl.dsp.focus({ direction = "r" })) end })
 
--- Caps Lock switches layouts. Shift + Caps Lock starts Compose.
+-- Caps Lock switches layouts. Shift + Caps Lock stays Compose.
+-- Right Ctrl activates typographic symbols (Shift selects the fourth level).
 hl.config({
   input = {
-    kb_rules = "caps_layout",
-    kb_options = "local:caps_layout,local:typography,lv5:rctrl_switch",
+    kb_options = "grp:alts_toggle,local:caps_layout_shift_compose,misc:typo,lv3:switch",
+    touchpad = { natural_scroll = true },
   },
 })

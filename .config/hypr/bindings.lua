@@ -25,3 +25,12 @@
 -- Logitech MX Keys examples:
 -- o.bind("SUPER + H", nil, "voxtype record toggle")
 -- o.bind("SUPER + PERIOD", nil, { panel = "omarchy.emojis" })
+
+local omalt_tab = os.getenv("HOME") .. "/.config/omarchy/plugins/io.github.codesmith28.omalt-tab/hypr/bindings.lua"
+local f = io.open(omalt_tab, "r")
+if f then
+  f:close()
+  dofile(omalt_tab)
+end
+
+o.bind("SUPER + ALT + D", "OmaDeploy", { panel = "makunin.omadeploy" })

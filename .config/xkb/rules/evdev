@@ -1,0 +1,4 @@
+! include %E/evdev
+
+! option = symbols
+  local:caps_layout_shift_compose = +local(caps_layout_shift_compose)

@@ -1,3 +1,8 @@
+-- >>> station windows >>>
+-- setting: rounding
+hl.config({decoration={rounding=10}})
+-- <<< station windows <<<
+
 -- Change the default Omarchy look'n'feel.
 
 -- Opt another application in to Omarchy's standard transparency.
