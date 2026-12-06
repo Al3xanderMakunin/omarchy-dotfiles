@@ -1,6 +1,6 @@
 # Настройки Omarchy
 
-Снимок пользовательских настроек Omarchy 4.6.0-1. Активная тема — Catppuccin, фон — Totoro (`1-totoro.webp`).
+Снимок пользовательских настроек Omarchy 4.6.0-1. Активная тема — Catppuccin Latte, фон — `1-color-fade.webp`.
 
 В `.config/` сохранены настройки Hyprland, панели и меню Omarchy, раскладки XKB, пользовательский хук смены темы, конфигурации терминалов, btop, Lazygit и Starship.
 
@@ -13,8 +13,8 @@
 Чтобы применить тему и фон, выполните:
 
 ```sh
-omarchy theme set Catppuccin
-omarchy theme bg set "$(omarchy theme dir catppuccin)/backgrounds/1-totoro.webp"
+omarchy theme set "Catppuccin Latte"
+omarchy theme bg set "$(omarchy theme dir catppuccin-latte)/backgrounds/1-color-fade.webp"
 ```
 
 В Station включено следование теме. Локальные пути к кэшу закреплённых обоев и профилей исключены из снимка. Хук `10-owe-sync` использует `socat` и обращается к сокету работающего демона `owe`.
