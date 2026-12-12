@@ -9,11 +9,12 @@
 -- only the bindings you want below:
 --   omarchy_default_bindings = false
 
--- To disable all preinstalled app/webapp bindings, set:
+-- To disable only the preinstalled app/webapp bindings, set this in the same
+-- place in ~/.config/hypr/hyprland.lua:
 --   omarchy_preinstalled_bindings = false
 
--- Add a new binding.
--- o.bind("SUPER + SHIFT + R", "SSH", "alacritty -e ssh your-server")
+-- Add a new binding. xdg-terminal-exec opens the default terminal.
+-- o.bind("SUPER + SHIFT + R", "SSH", "xdg-terminal-exec -e ssh your-server")
 
 -- Change an existing binding. o.rebind takes the same arguments as o.bind.
 -- This example replaces the default file manager with Flea.
@@ -26,11 +27,30 @@
 -- o.bind("SUPER + H", nil, "voxtype record toggle")
 -- o.bind("SUPER + PERIOD", nil, { panel = "omarchy.emojis" })
 
-local omalt_tab = os.getenv("HOME") .. "/.config/omarchy/plugins/io.github.codesmith28.omalt-tab/hypr/bindings.lua"
-local f = io.open(omalt_tab, "r")
-if f then
-  f:close()
-  dofile(omalt_tab)
+o.rebind("SUPER + SHIFT + A", "ChatGPT Desktop", { launch = "chatgpt" })
+
+-- fathom: begin
+do
+  local fathom = os.getenv("HOME") .. "/.config/omarchy/plugins/io.github.mtolhuys.fathom/hypr/fathom.lua"
+  local file = io.open(fathom, "r")
+  if file then
+    file:close()
+    pcall(dofile, fathom)
+  end
+end
+-- fathom: end
+
+if package.searchpath("hypr.omarchy-spaces", package.path) then
+  local spaces = require("hypr.omarchy-spaces")
+
+  spaces.bind_tab_keys()
+  o.rebind("SUPER + B", "Show or hide spaces", spaces.toggle_sidebar())
+  o.rebind("SUPER + RETURN", "Terminal", spaces.terminal())
 end
 
-o.bind("SUPER + ALT + D", "OmaDeploy", { panel = "makunin.omadeploy" })
+-- >>> omamail default mail client, do not edit by hand
+hl.unbind("SUPER + SHIFT + E")
+hl.unbind("SUPER + SHIFT + ALT + E")
+o.bind("SUPER + SHIFT + E", "Email", "gtk-launch dev.huacnlee.omamail")
+o.bind("SUPER + SHIFT + ALT + E", "New email", "xdg-open mailto:")
+-- <<< omamail default mail client

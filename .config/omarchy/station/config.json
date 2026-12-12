@@ -14,7 +14,7 @@
   "keybindings": {},
   "approvedReplacements": [],
   "hideNative": true,
-  "hideDisplay": false,
+  "hideDisplay": true,
   "compactMode": "hover",
   "showOpenApps": true,
   "panelPosition": "center-landscape",
@@ -24,8 +24,8 @@
       "position": "top",
       "width": 100,
       "height": 0,
-      "background": "solid",
-      "style": "pill",
+      "background": "blur",
+      "style": "default",
       "contentSize": 0
     }
   },
@@ -46,7 +46,7 @@
     "innerGap": 10,
     "outerGap": 10,
     "split": 50,
-    "rounding": 10,
+    "rounding": 0,
     "speed": 1.32
   }
 }
