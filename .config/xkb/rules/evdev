@@ -1,4 +1,4 @@
-! include %E/evdev
+! include /etc/xkb/rules/evdev
 
 ! option = symbols
   local:caps_layout_shift_compose = +local(caps_layout_shift_compose)

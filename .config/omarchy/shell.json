@@ -2,17 +2,19 @@
   "bar": {
     "background": "opaque",
     "layout": {
-      "center": [
-        {
-          "id": "omarchy.clock",
-          "format": "ddd d MMM HH:mm",
-          "formatAlt": "d MMMM 'W'ww yyyy",
-          "verticalFormat": "HH\n—\nmm"
-        }
-      ],
+      "center": [],
       "centerBegin": [
         {
           "id": "omarchy.indicators"
+        },
+        {
+          "id": "io.github.mattwolfgang.clock",
+          "format": "ddd d MMM h:mm AP",
+          "formatAlt": "d MMMM 'W'ww yyyy",
+          "verticalFormat": "HH\n—\nmm"
+        },
+        {
+          "id": "vornashev.yandex-music"
         }
       ],
       "centerEnd": [
@@ -42,15 +44,44 @@
           "id": "omarchy.elsewhen"
         },
         {
-          "id": "omarchy.weather"
+          "autoRefresh": true,
+          "formatMode": "system",
+          "id": "owee.weather",
+          "preferencesVersion": 1,
+          "temperatureMode": "C"
+        },
+        {
+          "id": "robzolkos.github",
+          "includeContributions": false,
+          "linkBehavior": "Browser tab",
+          "refreshIntervalSec": 300,
+          "repositoryScope": "Owned and organizations"
         },
         {
           "id": "omarchy.system-update"
+        },
+        {
+          "id": "io.github.dankestrick.omaiphone"
+        },
+        {
+          "id": "jankeesvw.notification-center"
+        },
+        {
+          "id": "omamail"
+        },
+        {
+          "id": "slcode777.omagotchi"
         }
       ],
       "left": [
         {
           "id": "omarchy.menu"
+        },
+        {
+          "id": "omarchy.workspaces"
+        },
+        {
+          "id": "gshulga.side-panel"
         }
       ],
       "right": [
@@ -58,7 +89,10 @@
           "id": "omarchy.tray"
         },
         {
-          "id": "makunin.omadeploy"
+          "id": "io.github.simonschubert.omalauncher"
+        },
+        {
+          "id": "omarchy.camera"
         },
         {
           "id": "omarchy.keyboard-layout"
@@ -67,16 +101,22 @@
           "id": "omarchy.agents"
         },
         {
-          "id": "omarchy.bluetooth"
-        },
-        {
-          "id": "omarchy.network"
-        },
-        {
           "id": "omarchy.monitor"
         },
         {
+          "id": "io.github.ncr.omaphones"
+        },
+        {
+          "id": "omarchy.bluetooth"
+        },
+        {
           "id": "omarchy.audio"
+        },
+        {
+          "id": "io.github.x3me.nexthop"
+        },
+        {
+          "id": "omarchy.network"
         },
         {
           "id": "omarchy.power",
@@ -88,39 +128,60 @@
           "id": "superwhisper.panel"
         },
         {
-          "id": "io.github.simonschubert.omalauncher"
+          "id": "pulse.omarchy"
         },
         {
           "id": "com.omastorm.radar"
         },
         {
           "id": "io.github.twiking.omacontrol"
+        },
+        {
+          "id": "shilai_li.ssh-manager"
+        },
+        {
+          "id": "yamz8.newmarchy"
+        },
+        {
+          "id": "gigerit.omahosts"
+        },
+        {
+          "id": "io.github.qempexe.plume"
         }
       ]
     },
-    "position": "top",
-    "id": "yakumy.station",
     "monitors": {
       "eDP-1": {
+        "background": "blur",
+        "contentSize": 0,
         "enabled": true,
-        "position": "top",
-        "width": 100,
         "height": 0,
-        "background": "solid",
-        "style": "pill",
-        "contentSize": 0
+        "position": "top",
+        "style": "default",
+        "width": 100
       }
-    }
+    },
+    "position": "top"
   },
+  "cloneSourceRestores": [
+    "io.github.mattwolfgang.clock",
+    "io.github.sirjul1337.lock-explorer"
+  ],
+  "disabledPlugins": [
+    "omarchy.clock",
+    "omarchy.lock"
+  ],
   "dock": {
+    "background": "auto",
     "pinned": [
       "folio",
-      "chromium",
-      "foot",
+      "omarchy-browser",
+      "omarchy-terminal",
+      "omarchy-agent",
       "omacalc",
       "omawrite",
-      "X",
-      "YouTube"
+      "cliamp",
+      "Game Vibes"
     ],
     "position": "bottom",
     "visibility": "hidden"
@@ -131,24 +192,14 @@
   },
   "plugins": [
     {
-      "id": "typecraft.omacast"
+      "id": "io.github.mtolhuys.fathom"
     },
     {
+      "design": "snowfall",
       "id": "io.github.sirjul1337.lock-explorer",
-      "tourSeen": true,
       "openAs": "panel",
-      "design": "island"
-    },
-    {
-      "id": "io.github.codesmith28.omalt-tab"
+      "tourSeen": true
     }
   ],
-  "version": 1,
-  "disabledPlugins": [
-    "omarchy.lock",
-    "omarchy.disk-speedtest"
-  ],
-  "cloneSourceRestores": [
-    "io.github.sirjul1337.lock-explorer"
-  ]
+  "version": 1
 }
