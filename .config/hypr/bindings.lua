@@ -23,11 +23,14 @@
 -- Disable a default binding without replacing it.
 -- hl.unbind("SUPER + SHIFT + B")
 
+-- Keep Right Ctrl (XKB lv3:switch) available for typing special characters.
+hl.unbind("ISO_Level3_Shift")
+
 -- Logitech MX Keys examples:
 -- o.bind("SUPER + H", nil, "voxtype record toggle")
 -- o.bind("SUPER + PERIOD", nil, { panel = "omarchy.emojis" })
 
-o.rebind("SUPER + SHIFT + A", "ChatGPT Desktop", { launch = "chatgpt" })
+o.rebind("SUPER + SHIFT + A", "Claude", { webapp = "https://claude.ai" })
 
 -- fathom: begin
 do

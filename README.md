@@ -1,8 +1,8 @@
 # Настройки Omarchy
 
-Снимок пользовательских настроек Omarchy 4.6.1-1. Активная тема — Last Horizon, фон — `1-eyes-wide.webp`.
+Снимок пользовательских настроек Omarchy 4.6.1-1. Тема не фиксируется, обои — [`wallpapers/libregate-light.png`](wallpapers/libregate-light.png).
 
-В `.config/` сохранены настройки Hyprland, панели и меню Omarchy, раскладки XKB, пользовательский хук смены темы, конфигурации терминалов, btop, Lazygit и Starship.
+В `.config/` сохранены настройки Hyprland, панели и меню Omarchy, раскладки XKB, хуки смены темы и шрифта, плагин эмодзи с русским поиском, конфигурации терминалов, btop, Lazygit и Starship.
 
 ## Восстановление
 
@@ -12,11 +12,12 @@
 
 Для сочетаний клавиш Spaces установите плагин `com.t4t5.spaces`. Его установщик создаёт ссылку `hypr/omarchy-spaces.lua`. Для настроек Station понадобится плагин `yakumy.station`.
 
-Чтобы применить тему и фон, выполните:
+Чтобы применить обои, выполните из корня репозитория:
 
 ```sh
-omarchy theme set "Last Horizon"
-omarchy theme bg set "$(omarchy theme dir last-horizon)/backgrounds/1-eyes-wide.webp"
+mkdir -p ~/Pictures/Wallpapers
+cp wallpapers/libregate-light.png ~/Pictures/Wallpapers/
+omarchy theme bg set ~/Pictures/Wallpapers/libregate-light.png
 ```
 
-В Station включено следование теме. Локальные пути к кэшу закреплённых обоев и профилей исключены из снимка. Хук `10-owe-sync` использует `socat` и обращается к сокету работающего демона `owe`.
+В Station включено следование теме. Локальные пути к кэшу закреплённых обоев и профилей исключены из снимка. Хук `10-owe-sync` использует `socat` и обращается к сокету работающего демона `owe`. Хуки `omazed` требуют установленного пакета `omazed`. Пункты меню Help, Package и AUR используют команды `omarchy-help` (из плагина Archy, `io.github.respira-crece-lidera.archy`) и `omarchy-pkg-browse`; в снимок они не входят.
