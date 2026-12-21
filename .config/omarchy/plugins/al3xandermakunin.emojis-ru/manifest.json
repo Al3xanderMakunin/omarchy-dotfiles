@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "al3xandermakunin.emojis-ru",
+  "name": "Emojis (Russian and English)",
+  "version": "1.0.0",
+  "author": "Omarchy",
+  "description": "Search, copy, and type emojis",
+  "kinds": [
+    "overlay"
+  ],
+  "entryPoints": {
+    "overlay": "Emojis.qml"
+  },
+  "omarchy": {
+    "clonedFrom": "omarchy.emojis"
+  }
+}

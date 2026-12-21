@@ -5,7 +5,7 @@ hl.config({
   input = {
     kb_layout = "us,ru",
     kb_variant = "colemak,typewriter",
-    kb_options = "local:caps_layout_shift_compose",
+    kb_options = "local:caps_layout_shift_compose,misc:typo,lv3:switch",
     touchpad = { natural_scroll = true },
   },
 })
